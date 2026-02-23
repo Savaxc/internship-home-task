@@ -67,7 +67,7 @@ mutation {
 ```
 
 ### 2. Get All Users
-```
+```graphql
 query {
   users {
     id
@@ -78,7 +78,7 @@ query {
 ```
 
 ### 3. Filter Users (Search)
-```
+```graphql
 query {
   users(filter: "John") {
     name
@@ -88,7 +88,7 @@ query {
 ```
 
 ### 4. Delete a User
-```
+```graphql
 mutation {
   deleteUser(id: "paste-user-id-here")
 }
